@@ -21,6 +21,8 @@ class _SignupState extends State<Signup> {
     return Scaffold(
       appBar: AppBar(
         title: const Text("Inscription"),
+        backgroundColor: Colors.blue,
+
       ),
       body: Form(
         key: _formKey,
